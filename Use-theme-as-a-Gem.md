@@ -17,6 +17,7 @@ You need to add your content:
   - Your project pages in `_portfolio`
   - Any other page and feature pages (using the layout) in `pages`
   - The `_config.yml` file with all of the right configuration in it.
+      ```theme: type-on-strap```
   - The `index.html` page that will be the home of your website
   
 All the rest is already within the Gem and you don't need to tale care of it.
