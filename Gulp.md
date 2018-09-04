@@ -12,12 +12,6 @@ Then use the default to minimize the JS and the images
 gulp default
 ```
 
-To starts the theme for dev
-
-```
-gulp serve
-```
-
 ### For development
 
 Each dependency has to be download using
