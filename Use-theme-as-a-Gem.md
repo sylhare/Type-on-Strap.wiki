@@ -33,9 +33,10 @@ Then you can start your website using:
 jekyll serve
 ```
 
-### Warning
+### Github
 
-> **:warning: Does not work in Github page as a Gem.**
->
-> For a **Github page**, please [fork the master branch](https://github.com/Sylhare/Type-on-Strap) and follow the instructions
+To use it as a gem with github, you need to add:
+```yaml
+remote_theme: sylhare/Type-on-Strap
+```
 
