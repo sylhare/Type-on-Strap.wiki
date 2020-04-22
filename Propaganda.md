@@ -16,6 +16,8 @@ https://talk.jekyllrb.com/t/jekyll-theme-showcase-share-your-jekyll-themes/1382/
 
 https://talk.jekyllrb.com/t/jekyll-showcase-share-your-sites-built-with-jekyll/44/91?u=sylhare
 
+https://jekyll-themes.com/type-on-strap/
+
 ### Hosted Image
 
 https://sylhare.imgur.com/all/
