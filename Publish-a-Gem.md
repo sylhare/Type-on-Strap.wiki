@@ -1,4 +1,8 @@
-Ok leaving here some more insight. First to test that the gem gets all the required documents:
+Ok leaving here some more insight. 
+
+### Manually
+
+First to test that the gem gets all the required documents:
 ```bash
 gem build type-on-strap.gemspec 
 gem unpack type-on-strap-x.x.gem 
@@ -20,5 +24,12 @@ No I want to push the gem online and test it from there.
 gem push type-on-strap-x.x.gem 
 # Delete the gem online
 gem yank type-on-strap -v x-x 
-
 ```
+
+### Travis-ci
+
+- [Building a Ruby Project](https://docs.travis-ci.com/user/languages/ruby/)
+- [RubyGems Deployment](https://docs.travis-ci.com/user/deployment/rubygems/)
+- [Build Stages: Deploying to Rubygems](https://docs.travis-ci.com/user/build-stages/deploy-rubygems/)
+
+
