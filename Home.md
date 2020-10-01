@@ -7,6 +7,9 @@
 * Math Rendering : [KateX](https://github.com/Khan/KaTeX)
 * Seo Tags : [Optimize for search engine](https://help.github.com/articles/search-engine-optimization-for-github-pages/)
 
-## Other choices
+## Misc and extra
 
 * Search feature : [lunr.js](https://lunrjs.com/guides/getting_started.html) [tutorial](https://learn.cloudcannon.com/jekyll/jekyll-search-using-lunr-js/#lunrjs)
+* Compress Jekyll : [jekyll-compress-html](https://github.com/penibelst/jekyll-compress-html)
+* [Site checker](https://sitechecker.pro/)
+* [Google lighthouse](https://developers.google.com/speed/pagespeed/)
