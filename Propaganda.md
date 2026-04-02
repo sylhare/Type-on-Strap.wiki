@@ -8,6 +8,14 @@ http://jekyllthemes.org/
 
 https://github.com/jekyllrc/jekyllthemes
 
+https://adminlte.io/blog/free-jekyll-themes/
+
+https://www.bestjekyllthemes.com/theme/sylhare-type-on-strap/
+
+https://jamstackthemes.dev/theme/jekyll-type-on-strap-theme/
+
+https://themejekyll.github.io/theme/type-on-strap/
+
 ### Jekyll theme pages
 
 https://github.com/jekyll/jekyll/wiki/Themes
